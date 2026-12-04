@@ -72,7 +72,7 @@ pie showData title Where my learning time goes (my own estimate)
     "C and C++" : 10
 ```
 
-<sub>These numbers are a rough guess. Edit the values after each colon to match your real time.</sub>
+
 
 <div align="center">◈ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ◈</div>
 
