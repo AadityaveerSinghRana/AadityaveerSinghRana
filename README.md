@@ -83,11 +83,11 @@ pie showData title Where my learning time goes (my own estimate)
  │
  ├── 🧵 LoomBook AI
  │    ├─ status ➜ 🔨 Building
- │    └─ about  ➜ add a one-line description here
+ │    └─ about  ➜ an AI storytelling assistant with attention mapping using supabase
  │
  ╰── 🌿 Tribulum
       ├─ status ➜ 🔨 Building
-      └─ about  ➜ add a one-line description here
+      └─ about  ➜ An AgriTech solution for farmers inclusive of Drones,NIR Device,Ultrasonic sensors and satellites imagery connection
 ```
 
 <div align="center">◈ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ◈</div>
