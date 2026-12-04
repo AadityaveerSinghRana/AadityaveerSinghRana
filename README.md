@@ -119,9 +119,9 @@ pie showData title Where my learning time goes (my own estimate)
 
 <div align="center">
 
-| 🔗 LinkedIn | 🐦 X | ✉️ Email |
+| 🔗 LinkedIn | ✉️ Email |
 |:---:|:---:|:---:|
-| Aadityaveer Singh Rana | add your handle | aadityaveersinghrana@gmail.com |
+| Aadityaveer Singh Rana | aadityaveersinghrana@gmail.com |
 
 *Always happy to talk about AI, code and ideas.*
 
